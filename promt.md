@@ -1,0 +1,1 @@
+" Make a hackthon section for my landing page its theme is a DEV Conferrence. in the contenct section add there will be teams they will build something under24 hr and there will be prize money for the winner . add a grid with 4 coloums saying the prize , tracks , time and expected participants. at the end there will a button called register now"
