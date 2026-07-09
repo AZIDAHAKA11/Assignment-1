@@ -255,6 +255,7 @@ nav {
     min-height: 100%;
 }
 .hackathon {
+    margin-bottom: 80px;
     background-color: rgb(15, 27, 61);
     padding: 80px 25px;
     border-radius: 15px;
@@ -303,4 +304,50 @@ nav {
 .hackathon-button {
     font-size: 14px;
     padding: 12px 30px;
+}
+.social-icons{
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons img{
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.footer{
+    background-color: rgb(15, 27, 61);
+    padding: 20px 0;
+}
+
+.footer-container{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+}
+
+.footer-links{
+    color: rgba(255,255,255,0.7);
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.social-icons{
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons img{
+    
+    width: 22px;
+    cursor: pointer;
+}
+
+.copyright{
+    color: rgba(255,255,255,0.7);
+    font-size: 14px;
 }
